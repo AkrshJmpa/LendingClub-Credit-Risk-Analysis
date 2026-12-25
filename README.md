@@ -15,6 +15,7 @@ The objective is to understand the credit risk profile of a loan portfolio, iden
 The analysis aims to understand which loan grades have the highest probability of default, how credit risk varies across grades, how an economic downturn could affect expected credit losses, and which grades contribute most to additional expected losses.
 
 ## Dataset: Where Is the Information From and Why Was It Chosen?
+**Dataset source:** [LendingClub Accepted Loans Dataset – Kaggle](https://www.kaggle.com/datasets/wordsforthewise/lending-club)
 
 **Source:** LendingClub Accepted Loan Dataset (2007–2018 Q4).
 
