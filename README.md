@@ -85,7 +85,7 @@ The stressed values were compared against historical estimates to calculate addi
 These are analytical assumptions created for this project and are not calibrated forecasts of an actual economic downturn.
 
 ## Power BI: Everything We Did
-![LendingClub Credit Risk Dashboard](Dashboard-Screenshots/Dashboard.png)
+![LendingClub Credit Risk Dashboard](dassh%20ss.jfif)
 
 The final Master Risk Summary generated through SQL was exported as a CSV file and imported into Power BI.
 
